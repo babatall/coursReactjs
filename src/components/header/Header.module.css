@@ -1,0 +1,17 @@
+.header {
+
+    background-color: #d6d6d6;
+    height: 100px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+  
+    
+}
+.header h2 {
+    color: #333333;
+    font-size: 34px;
+    padding: 30px 20px;
+    margin: 0;
+    text-align: left
+}
